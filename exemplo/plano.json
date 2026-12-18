@@ -1,0 +1,41 @@
+{
+  "budget": 900,
+  "buffer_min": 45,
+  "items": [
+    {
+      "from": "Mainland port",
+      "to": "Ilha Verde",
+      "ferry_min": 55,
+      "stay_nights": 3,
+      "cost": 180
+    },
+    {
+      "from": "Ilha Verde",
+      "to": "Porto Azul",
+      "ferry_min": 80,
+      "stay_nights": 2,
+      "cost": 150
+    },
+    {
+      "from": "Porto Azul",
+      "to": "Farol Island",
+      "ferry_min": 140,
+      "stay_nights": 4,
+      "cost": 260
+    },
+    {
+      "from": "Farol Island",
+      "to": "Baía Serena",
+      "ferry_min": 65,
+      "stay_nights": 2,
+      "cost": 140
+    },
+    {
+      "from": "Baía Serena",
+      "to": "Mainland port",
+      "ferry_min": 95,
+      "stay_nights": 1,
+      "cost": 120
+    }
+  ]
+}
